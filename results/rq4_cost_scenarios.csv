@@ -1,0 +1,16 @@
+parameter,value,net_cost_saving
+annual_fault_events,8,6500.0
+annual_fault_events,12,9750.0
+annual_fault_events,15,12187.5
+annual_fault_events,20,16250.0
+annual_fault_events,25,20312.500000000004
+fn_cost,1000,14187.5
+fn_cost,1400,13187.5
+fn_cost,1800,12187.5
+fn_cost,2200,11187.5
+fn_cost,2600,10187.5
+tp_savings,900,6562.500000000001
+tp_savings,1100,9062.5
+tp_savings,1350,12187.5
+tp_savings,1550,14687.5
+tp_savings,1750,17187.5

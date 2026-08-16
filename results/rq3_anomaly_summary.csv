@@ -1,0 +1,9 @@
+source_run,fault_label,n,mean_score,p_value,significant
+BaselineTestD,Normal,81363,0.4232819828244071,,
+BaselineTestE,Normal,81249,0.4545230799274457,,
+Fault1_DisplayCaseDoorOpen,DisplayCaseDoorOpen,81234,0.4247749292738727,1.0,False
+Fault2_IceAccumulation,IceAccumulation,26395,0.5102061522964266,0.0,True
+Fault3_EvapValveFailure,EvapValveFailure,81280,0.4800074377756102,0.0,True
+Fault4_MTEvapFanFailure,MTEvapFanFailure,81238,0.4227434999047324,1.0,False
+Fault5_CondAPBlock,CondAPBlock,81094,0.4338206563312804,1.0,False
+Fault6_MTEvapAPBlock,MTEvapAPBlock,81237,0.4292291243676873,1.0,False

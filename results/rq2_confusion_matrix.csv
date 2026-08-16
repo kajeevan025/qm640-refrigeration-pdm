@@ -1,0 +1,8 @@
+,CondAPBlock,DisplayCaseDoorOpen,EvapValveFailure,IceAccumulation,MTEvapAPBlock,MTEvapFanFailure,Normal
+CondAPBlock,1110,215,78,0,10631,0,131
+DisplayCaseDoorOpen,2132,6748,37,0,3116,0,153
+EvapValveFailure,8,4781,3090,0,0,0,4313
+IceAccumulation,0,0,0,3960,0,0,0
+MTEvapAPBlock,52,4144,0,0,7582,187,222
+MTEvapFanFailure,0,0,0,0,418,5310,6459
+Normal,104,781,2299,0,1373,9804,46608

@@ -1,0 +1,12 @@
+source_run,true_fault,frac_predicted_fault,n,pred_fault
+BaselineTestA,0,0.32293547857494664,12182,0
+BaselineTestB,0,0.07597115227011965,12202,0
+BaselineTestC,0,0.17240813648293962,12192,0
+BaselineTestD,0,0.6061450225317493,12205,1
+BaselineTestE,0,0.0,12188,0
+Fault1_DisplayCaseDoorOpen,1,0.9874446085672083,12186,1
+Fault2_IceAccumulation,1,1.0,3960,1
+Fault3_EvapValveFailure,1,0.64624343832021,12192,1
+Fault4_MTEvapFanFailure,1,0.47000902601132355,12187,0
+Fault5_CondAPBlock,1,0.9892314015618577,12165,1
+Fault6_MTEvapAPBlock,1,0.9817838680561254,12187,1

@@ -1,0 +1,3 @@
+test,statistic,p_value
+"Isolation Forest (pooled, any fault)",32754883206.0,1.0
+"LOF (pooled, any fault, 40k subsample)",80559189.0,1.0

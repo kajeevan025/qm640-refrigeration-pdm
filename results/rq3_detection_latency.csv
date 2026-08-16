@@ -1,0 +1,9 @@
+source_run,fault_label,detection_latency_seconds,run_length_seconds
+BaselineTestD,Normal,49160.0,86399.0
+BaselineTestE,Normal,31532.0,86399.0
+Fault1_DisplayCaseDoorOpen,DisplayCaseDoorOpen,44866.0,86399.0
+Fault2_IceAccumulation,IceAccumulation,34200.0,86340.0
+Fault3_EvapValveFailure,EvapValveFailure,5280.0,86340.0
+Fault4_MTEvapFanFailure,MTEvapFanFailure,48899.0,86399.0
+Fault5_CondAPBlock,CondAPBlock,42625.0,86399.0
+Fault6_MTEvapAPBlock,MTEvapAPBlock,46883.0,86399.0
